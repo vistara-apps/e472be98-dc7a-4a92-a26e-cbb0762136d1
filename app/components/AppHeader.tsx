@@ -32,7 +32,7 @@ export function AppHeader() {
               transition={{ type: "spring", stiffness: 500, damping: 30 }}
               className="bg-dark-surface/50 backdrop-blur-sm rounded-lg px-3 py-2 border border-white/10"
             >
-              <Identity address={address} />
+              <Identity address={address}>{address}</Identity>
             </motion.div>
           )}
           
